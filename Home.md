@@ -8,4 +8,4 @@ other folder
 
 |Test|Test2|
 |---|---|
-|[[Link|folder-Test]]|Test|
+|[[Link\|folder-Test]]|Test|
