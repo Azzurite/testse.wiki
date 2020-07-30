@@ -5,3 +5,7 @@ image folder
 
 other folder
 [[folder/test.png]]
+
+|Test|Test2|
+|---|---|
+|[[Link|folder-Test]]|Test|
