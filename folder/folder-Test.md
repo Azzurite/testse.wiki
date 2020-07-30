@@ -2,7 +2,7 @@ Test folder
 
 [[test.png]]
 
-# Heading
+# Test-Heading
 
 
 * text
