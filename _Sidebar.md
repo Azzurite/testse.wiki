@@ -1,2 +1,2 @@
 * [[Test main|Test]]
-* [[Test folder|folder/Test]]
+* [[Test folder|folder-Test]]
